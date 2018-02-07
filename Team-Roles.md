@@ -2,4 +2,4 @@
 * jianzhao zheng:database
 * Xiaoyun Ding: back end
 * Alison: Enable logging in functionality, enable Habit Rabbit to sync with other apps
-* Sunny:
+* Sunny: add-on features
