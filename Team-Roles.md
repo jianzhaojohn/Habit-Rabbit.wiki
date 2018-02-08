@@ -24,13 +24,13 @@ overall structure discussion, include but not limited to: system structure, data
                                         create useful and flexible code/function. allow all functions to interact with 
                                         each other without any errors. making sure code/function is readable and modular.
 
-## LangXian Xu:                                 
+## LangXian Xu (Sunny):                                 
  (back-end developer)mainly focus on the add-on features. this include but not 
                                         limited to: create modular code to achieve all the add-on feature and allow them 
                                         to cooperate with original code without any error.
 
 ------------------------------------------------------------------------------------------------------------------------  
-## Jonathan/JianZhao/Xiaoyun/Alison/Sunny: 
+## Jonathan/JianZhao/Xiaoyun/Alison/LangXian: 
 testing the final product together. this include but not limited to: create test case, and run with really deceive and gather user feedback.
 
 ## P.S
