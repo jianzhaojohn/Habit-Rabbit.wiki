@@ -24,7 +24,7 @@ overall structure discussion, include but not limited to: system structure, data
                                         create useful and flexible code/function. allow all functions to interact with 
                                         each other without any errors. making sure code/function is readable and modular.
 
-## Sunny:                                 
+## Sunny(LangXian Xu):                                 
  (back-end developer)mainly focus on the add-on features. this include but not 
                                         limited to: create modular code to achieve all the add-on feature and allow them 
                                         to cooperate with original code without any error.
