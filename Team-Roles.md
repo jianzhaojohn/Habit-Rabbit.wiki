@@ -1,4 +1,4 @@
-## Jonathan/JianZhao/Xiaoyun/Alison/Sunny: 
+## Jonathan/JianZhao/Xiaoyun/Alison/LangXian: 
 
 overall structure discussion, include but not limited to: system structure, data 
                                         structure, how to communicate with server and so on.
