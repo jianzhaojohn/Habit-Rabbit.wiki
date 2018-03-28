@@ -72,16 +72,17 @@ habits(email) references user(username)
 * record(**_task, time_**, date),
 record(task) references habits(habit_id)
 
-The temporary user data are stored in the local device using shared preferences as key-value pairs. We now have habit_[id], records, etc. saved as keys. Whereas values are written as Json objects.
+The temporary user data are stored in the local device using shared preferences as key-value pairs. We now have habit_[id], records, etc. saved as keys. 
+All those temporary data will be cleared if the user logout or delete our app.
 
 ### Language
 
-At the same time, we use Php language to write MySQL queries to manipulate our Database. 
+At the same time, we use Php language to write MySQL queries to communicate with our sever Database. Those php files are running at the background of our [homepage](http://habit-rabbit.000webhostapp.com/), together with database.
 
     Habit-Rabbit/
     └── php file/
 
-Each file take care of one request, including register, login, add habit, delete habit, edit habit, add record, etc.
+The php file folder under this project contains backups of our server php files. Each file takes care of one request from user end, including register, login, add habit, delete habit, edit habit, add record, etc.
 
 Backend functionality to the server is located here and has mostly been taken care of.
 
@@ -90,7 +91,7 @@ Backend functionality to the server is located here and has mostly been taken ca
 We are using volley, an HTTP library, to help transmit network data. In short, you put your user data into a map whenever sending the request and take some action after you get the response.
 [https://developer.android.com/training/volley/index.html](https://developer.android.com/training/volley/index.html)
 
-All data transmitting from server to user are in JSON format, same as data stored in local device. With the help of Gson, Java objects can easily convert to Json objects, vice versa.
+All data transmitting from server to user are in JSON format, the same as temporary data stored in local device. With the help of Gson, Java objects can easily convert to Json objects, vice versa.
 
 ### where most of data exchange happend
 
