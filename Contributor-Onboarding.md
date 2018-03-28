@@ -32,10 +32,12 @@ We are using MySQL Database to store user information.
 The relational schema is as follow (keys are bold and italic):
 * user(_**user_id**_, username, password)
 * habits(**_habit_id_**, email, habit, description, period, times, reminder, start_time) 
-  habits(email) references user(username)
+** habits(email) references user(username)
 * record(**_task, time_**, date) 
-  record(task) references habits(habit_id)
+** record(task) references habits(habit_id)
 > 
+
+At the same time, we use Php language to write MySQL queries to manipulate our Database. The Php files are stored at php folder.
 
     Habit-Rabbit/
     └── php file/
