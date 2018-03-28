@@ -1,7 +1,7 @@
 # How to use our app
 
 our product required a android device with version 7.0 (API 24) or above. (with lower version, the app may crash. most likely happened when using profile function. But profile page is not in our user story).
-when you have your device really, you can download the [APK file](https://drive.google.com/file/d/0B5mPzcwLTPnPQ1VfbldDUHU5eXhTazFzVC1NWUJSQmUtaUpn/view?usp=sharing) here. when finish downloading, please following your device's instruction to complete installation and you are ready to use our app.
+when you have your device ready, you can download the [APK file](https://drive.google.com/file/d/0B5mPzcwLTPnPQ1VfbldDUHU5eXhTazFzVC1NWUJSQmUtaUpn/view?usp=sharing) here. when finish downloading, please following your device's instruction to complete installation and you are ready to use our app.
 (warnning: to do this, you need to allow your device to allow installation from unknown sources. if you need help with this, here is the [LINK](https://www.applivery.com/docs/troubleshooting/android-unknown-sources)
 
 If you don't have an android device, please read our [README](https://github.com/jianzhaojohn/Habit-Rabbit) for instruction to run app with android studio.
