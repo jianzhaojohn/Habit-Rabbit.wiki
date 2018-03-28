@@ -60,7 +60,8 @@ sign in to the app. All the data initialization also happened here. when user si
 
 # Backend
 
-> 
+### Database
+
 We are using MySQL Database to store user information.
 The relational schema is as follow (keys are bold and italic):
 * user(_**user_id**_, username, password)
@@ -68,7 +69,8 @@ The relational schema is as follow (keys are bold and italic):
 habits(email) references user(username)
 * record(**_task, time_**, date),
 record(task) references habits(habit_id)
-> 
+
+### Language
 
 At the same time, we use Php language to write MySQL queries to manipulate our Database. 
 
@@ -76,4 +78,10 @@ At the same time, we use Php language to write MySQL queries to manipulate our D
     └── php file/
 
 Backend functionality to the server is located here and has mostly been taken care of.
+
+### Server-User Communication
+
+We are using volley, an HTTP library, to help transmit network data. In short, you put your user data into a map when sending the request and take some action after you get the response.
+
+All data transmitting from server to user are in JSON format, same as data stored in local device. 
 ***
