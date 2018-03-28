@@ -64,13 +64,15 @@ sign in to the app. All the data initialization also happened here. when user si
 
 ### Database
 
-We are using MySQL Database to store user information.
+We are using MySQL Database to store users information at the server end.
 The relational schema is as follow (keys are bold and italic):
 * user(_**user_id**_, username, password)
 * habits(**_habit_id_**, email, habit, description, period, times, reminder, start_time),
 habits(email) references user(username)
 * record(**_task, time_**, date),
 record(task) references habits(habit_id)
+
+The temporary user data are stored in the local device using shared preferences as key-value pairs. We now have habit_[id], records, etc. saved as keys. Whereas values are written as Json objects.
 
 ### Language
 
