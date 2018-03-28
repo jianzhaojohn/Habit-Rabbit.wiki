@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/jianzhaojohn/Habit-Rabbit/wiki)
 
-# Contributor Information
+# Contributor 
 
 * [Guidelines](https://github.com/jianzhaojohn/Habit-Rabbit/wiki/Contributor-Guidelines)
 * [Onboarding](https://github.com/jianzhaojohn/Habit-Rabbit/wiki/Contributor-Onboarding)
