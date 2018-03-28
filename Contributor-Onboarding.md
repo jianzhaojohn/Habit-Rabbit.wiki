@@ -25,6 +25,39 @@ We will be using Android Studio to develop our frontend.
 
 * The AndroidManifest.xml file describes the essential information about the app to the build tools and Android OS and is necessary. Editing the AndroidManifest file may be necessary depending on what you're changing with the build.
 
+
+## details and relations in all classes
+* **LoginActivity.java** - the is our login class. it create the login page and handle all the functionalities for user to 
+sign in to the app. All the data initialization also happened here. when user sign in with their account, program will automatically verify their information and pull their data from database and initialize them into Habit Object that program can use locally.
+
+* **Habit.java** - this is habit class. which used to turn the data from database into a habit object which program can modified locally. this class also contain functions for saving and updating the changes which users made for their habit.
+
+* **HabitList.java** - same as Habit.java the only difference is this class turn the data into a List of habit instead of single habit object.
+
+* **MainActivity.java** - this is the activity which program will start after user logged in. this activity create our main page. consider this as a central station which does no other functionality beside direct user to different pages.
+
+* **ProfileActivity.java** - this class handle part the functions that related to user account; include: set/change the user name, review the user achivement, ressting password and so on. (IMPORTANT- this page is not required in our user story, so nothing is implemented now; however, we will get it done later)
+
+* **EditProfileActivity.java** - part of ProfileActivity.java. this class handle other part of function related to user account
+
+* **SettingsActivity.java** - this is the setting page. (same as ProfileActivity.java, we have the user interface but dont have time to implement also it is not required in our user story. will be implemented later)
+
+* **AppCompatPreferenceActivity.java** - part of SettingActivity (nothing has implemented)
+
+* **DeadRabbitActivity.java** - this Activity only response to create page for users' habit when they NOT follow their habit
+
+* **RabbitReview.java** - this Activity only response to create page for users' habit when they DO follow their habit
+
+* **RegisterActivity.java** - this class handle the page and function for user to create new account. this activity can be activated through LoginActivity
+
+* **HabitListActivity.java** - this class is for displaying all the habit user have. Also response for deleted and created new habit.
+
+* **HabitDetailActivity.java && HabitDetailFragment.java** - those two class is created for user to review the detai of their habit and modified if neccessary. to undersatnd the relationship between Activity and Fragment you can read the document https://developer.android.com/guide/components/fragments.html
+
+* **CalendarActivity.java && AgendaItem_Fragment.java && AgendaAdapeter.java && Agenda_Fragment.java** - these four class create a Agenda view for user to review their habit. all habit is generate in the constructor of Agenda_Fragment.java. here are two link for you to undersatnd Adapter and Fragment in andorid: https://developer.android.com/guide/components/fragments.html  https://developer.android.com/reference/android/widget/Adapter.html
+
+* **StreakGraph.java** - a class that is not used in alpha release. may need to for later assignment.
+
 # Backend
 
 > 
