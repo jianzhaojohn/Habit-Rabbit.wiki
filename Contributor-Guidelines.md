@@ -1,3 +1,11 @@
+# How to use our app
+
+our product required a android device with version 7.0 (API 24) or above. (with lower version, the app may crash. most likely happened when using profile function. But profile page is not in our user story).
+when you have your device really, you can download the [APK file](https://drive.google.com/file/d/0B5mPzcwLTPnPQ1VfbldDUHU5eXhTazFzVC1NWUJSQmUtaUpn/view?usp=sharing) here. when finish downloading, please following your device's instruction to complete installation and you are ready to use our app.
+(warnning: to do this, you need to allow your device to allow installation from unknown sources. if you need help with this, here is the [link](https://www.google.com/search?ei=ora7WvnTDMmUjwTbj6OwCA&q=how+to+allow+installation+from+unknown+sources+in+android&oq=how+to+allow+installa&gs_l=psy-ab.3.1.0l10.1349.5818.0.8000.21.21.0.0.0.0.107.1877.18j3.21.0..2..0...1.1.64.psy-ab..0.21.1873...0i131k1j0i67k1.0.Km2cysOxNxA)) 
+
+If you don't have an android device, please read our README for instruction to run app with android studio.
+
 # Branching and Forking
 
 All feature branches must branch off of the develop branch, which in turn branches off of the master branch. Non-approved contributors must instead fork the repository.
