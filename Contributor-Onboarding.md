@@ -58,7 +58,7 @@ sign in to the app. All the data initialization also happened here. when user si
 
 * **StreakGraph.java** - a class that is not used in alpha release. may need to for later assignment.
 
-* **SharedPref.java** - most important class. this class handle all the functions we need for local device to communicate with serve (involve both read  and write data to database). all of data exchange involves this class
+* **SharedPref.java** - most important class. this class handle all the functions we need for local device to communicate with serve (involve both reading from and writing data to device). all of data exchange involves this class
 
 # Backend
 
