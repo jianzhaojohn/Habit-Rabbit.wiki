@@ -1,12 +1,12 @@
-# Wiki
+**Wiki**
 
 * [Home](https://github.com/jianzhaojohn/Habit-Rabbit/wiki)
 
-# Contributor 
+**Contributor**
 
 * [Guidelines](https://github.com/jianzhaojohn/Habit-Rabbit/wiki/Contributor-Guidelines)
 * [Onboarding](https://github.com/jianzhaojohn/Habit-Rabbit/wiki/Contributor-Onboarding)
 
-# Miscellaneous
+**Miscellaneous**
 
 * [Team Roles](https://github.com/jianzhaojohn/Habit-Rabbit/wiki/Team-Roles)
