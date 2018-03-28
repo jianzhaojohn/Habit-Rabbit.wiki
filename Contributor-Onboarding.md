@@ -8,17 +8,26 @@ Please do the following before continuing:
 We will be using Android Studio to develop our frontend.
 
     Habit-Rabbit/app/src/main/
-    ├── components/
+    ├── java/comjianzhaojohnhabit_rabbit/httpsgithub/habit_rabbit/
     |   └── ...  
-    ├── modules/
+    ├── res/
+    |   ├── layout/
+    |   |   └── ...
+    |   ├── minmap-hdpi/
     |   └── ...  
-    ├── utility/
-    |   └── ...
     ...
-    ├── main.css
-    ├── reducers.js
-    ├── routes.js
+    ├── AndroidManifest.xml
     ...
 
+* In the `layout` folder are the XML files, the code which the consumer directly sees, which correlate directly to every page of the app.
+
+* In `java/comjianzhaojohnhabit_rabbit/httpsgithub/habit_rabbit/` lies the Java code, the underlying functionality to the XML files, including but not limited to, animation declarations, variable declarations, and constructors. In the `minmap` series of folders are the PNG image resources that our app relies on.
+
+* The AndroidManifest.xml file describes the essential information about the app to the build tools and Android OS and is necessary. Editing the AndroidManifest file may be necessary depending on what you're changing with the build.
+
 # Backend
-Backend functionality
+
+    Habit-Rabbit/
+    └── php file/
+
+Backend functionality to the server is located here and has mostly been taken care of.
