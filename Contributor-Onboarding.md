@@ -86,6 +86,7 @@ Backend functionality to the server is located here and has mostly been taken ca
 ### Server-User Communication
 
 We are using volley, an HTTP library, to help transmit network data. In short, you put your user data into a map whenever sending the request and take some action after you get the response.
+[https://developer.android.com/training/volley/index.html](https://developer.android.com/training/volley/index.html)
 
 All data transmitting from server to user are in JSON format, same as data stored in local device. 
 
