@@ -88,4 +88,12 @@ Backend functionality to the server is located here and has mostly been taken ca
 We are using volley, an HTTP library, to help transmit network data. In short, you put your user data into a map whenever sending the request and take some action after you get the response.
 
 All data transmitting from server to user are in JSON format, same as data stored in local device. 
+
+### where most of data exchange happend
+
+* when user login (LoginActivity), local device will request from database to verify user input user name and password, and pull all the related data from database to local device.
+
+* when user create/deleted and modified their habit. (HabitDetailActivity && HabitListActivity)
+
+* when user check the progress of their habit. (AgendaItem_Fragment) 
 ***
