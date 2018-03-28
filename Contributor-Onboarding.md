@@ -1,6 +1,6 @@
 # Getting Started
 Please do the following before continuing:
-* read [our collaborator guidelines](https://github.com/jianzhaojohn/Habit-Rabbit/wiki/Collaborator-Guidelines) for expected procedures
+* read [our collaborator guidelines](https://github.com/jianzhaojohn/Habit-Rabbit/wiki/Contributor-Guidelines) for expected procedures
 * read [our README](https://github.com/jianzhaojohn/Habit-Rabbit/blob/develop/README.md) for information on how to run, build and test code
 * and [download Android Studio](https://developer.android.com/studio/index.html)
 
