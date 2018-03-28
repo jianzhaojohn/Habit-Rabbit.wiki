@@ -23,6 +23,3 @@ Alternatively, you can compile into an apk, however, this is not yet recommended
 
 Hit OK, then Play. Your APK will be located in the directory ProjectName\app\build\outputs\apk.
 
-## Prototype 
-https://youtu.be/g607Lzud3Ss
-
