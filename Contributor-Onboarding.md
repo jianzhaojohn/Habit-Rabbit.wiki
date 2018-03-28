@@ -79,6 +79,7 @@ At the same time, we use Php language to write MySQL queries to manipulate our D
     Habit-Rabbit/
     └── php file/
 
+Each file take care of one request, including register, login, add habit, delete habit, edit habit, add record, etc.
 Backend functionality to the server is located here and has mostly been taken care of.
 
 ### Server-User Communication
