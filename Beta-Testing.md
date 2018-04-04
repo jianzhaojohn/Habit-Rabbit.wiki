@@ -1,5 +1,5 @@
 ## Target 1
-The target is for a user who wants to create an account that I can log in and log out of for this app.
+The target is for a user who wants to create an account that can log in and log out of this app.
 
 ### Testing
 
@@ -27,5 +27,21 @@ You can view your new habit in the Habits menu, even after logging out and loggi
 
 The target is for a user who wants to change something about a habit that they previously inputted. For example, they might want to increase the frequency of a habit, or change the name.
 
+### Testing
+
+
+
+### Expected Outcome
+
+You are able to see that your habit has been successfully edited on the Habits page.
+
+
 ## Target 4
 The target is for a user who wants to prevent their virtual rabbit from dying by recording a habit that they have completed.
+
+### Testing
+
+
+
+### Expected Outcome
+
