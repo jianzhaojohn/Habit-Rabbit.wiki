@@ -1,7 +1,7 @@
 ## Target 1
 The target is for a user who wants to create an account that I can log in and log out of for this app.
 
-###Testing
+### Testing
 
 Open the app by clicking on the Habit Rabbit icon. Press on the "Register" button below the "Sign In" button. Type in your email, then type in your password twice (on the line below email, and the line below that). You will be brought to the log in menu. Type in the username and password into the two lines, and press "Sign In".
 
