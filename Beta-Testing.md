@@ -29,7 +29,7 @@ The target is for a user who wants to change something about a habit that they p
 
 ### Testing
 
-
+After creating an account and logging in (see the testing instructions for Target 1). the user will tap the side bar in the home menu, then click on "Habits". On the Habits screen, the user will then click on the name of the habit they wish to edit, to open the screen for the habit. On this screen, the user can rename the habit, set reminders, and change details, and edit other things about the habit. When the habit has been edited to the satisfaction of the user, the user will then click the pink, circular save button on the top right.
 
 ### Expected Outcome
 
