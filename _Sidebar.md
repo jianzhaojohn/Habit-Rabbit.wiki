@@ -4,7 +4,7 @@
 
 **Beta-Testing**
 
-[Beta-Testing](https://github.com/jianzhaojohn/Habit-Rabbit/wiki/Beta-Testing)
+* [Beta-Testing](https://github.com/jianzhaojohn/Habit-Rabbit/wiki/Beta-Testing)
 
 **Contributor**
 
