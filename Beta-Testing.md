@@ -5,7 +5,6 @@
 * As a user with a validate account, I will open this app, enter my email and password into "Email" and "Password" fields respectively, then tap the "SIGN IN" button bellow these two lines to log into the app.
 
 * As a user who has an account and wants to reinforce a positive habit that is completed a certain number of times within a specified period (say a week), I will open this app, sign in with my account ...........
-After creating an account and logging in (see the testing instructions for Target 1). the user will tap the side bar in the home menu, then click on "Habits". In the Habits menu, click the pink plus button in the bottom right corner. Type in the custom habit info in the correct bars (for example, the title bar can be "trim the cat's nails", the description can be "so that your thighs don't get massacred when cuddling" and the repeat can be "1", with "week" selected from the drop down menu). Hit "okay" once everything is typed in.
 
 * As a user who has an account and wants to prevent their virtual rabbit from dying by recording a habit that they have completed, .........
 
@@ -13,7 +12,7 @@ After creating an account and logging in (see the testing instructions for Targe
 
 ## Test 1
 * Target:
-  * The target is to test the feature of register a new unique account using the email and password provided by the user, with which he/she may login to the app latter.
+  * This target is to test the feature of register a new unique account using the email and password provided by the user, with which he/she may login to the Habit Rabbit app latter.
 * Testing Procedure
   1. Open the app by clicking on the Habit Rabbit icon. 
   1. Go to the register page by tapping the "Register Here" label bellow the light grey "SIGN IN" button.
@@ -27,13 +26,13 @@ After creating an account and logging in (see the testing instructions for Targe
 ## Test 2
 
 * Target:
-  * The target is for a user who wants to reinforce a positive habit that is completed a certain number of times within a specified period.
+  * This target is to test the process of adding a new positive habit that will be completed a certain number of times within a specified period.
 * Testing Procedure
-  * After creating an account and logging in (see the testing instructions for Target 1). the user will tap the side bar in the home menu, then click on "Habits". In the Habits menu, click the pink plus button in the bottom right corner. Type in the custom habit info in the correct bars (for example, the title bar can be "trim the cat's nails", the description can be "so that your thighs don't get massacred when cuddling" and the repeat can be "1", with "week" selected from the drop down menu). Hit "okay" once everything is typed in.
+  * After creating an account and logging in (see the testing instructions for Test 1), the user will tap the side bar in the home menu, then click on "Habits". In the Habits menu, click the pink plus button in the bottom right corner. Type in the custom habit info in the correct bars (for example, the title bar can be "trim the cat's nails", the description can be "so that your thighs don't get massacred when cuddling" and the repeat can be "1", with "week" selected from the drop down menu). Hit "okay" once everything is typed in.
 
 * Expected Outcome 
-  * You are able to see that your habit has been successfully edited on the Habits page.
-
+  * You are able to see that your habit has been successfully added at the end of habits list, which can be identified by habit name.
+  * You can also tap your habit to see the details about this habit to verify that this is the right one you created.
 
 ## Target 2
 
