@@ -4,7 +4,7 @@
 
 * As a user with a validate account, I will open this app, enter my email and password into "Email" and "Password" fields respectively, then tap the "SIGN IN" button bellow these two lines to log into the app.
 
-* As a user who has an account and wants to reinforce a positive habit that is completed a certain number of times within a specified period (say a week), I will open this app, sign in with my account and go the the Habit page. On the button right there is a button where you can create a new habit. once i clicked on it, i can see a new page with all the information about a new habit, by modifying those value i can create a custom habit that i want to reinforce. Finally, by clicking on the "ok" button on the button i will be finish with creating a habit. Now, i can see the new habit in a habit list.
+* As a user who has an account and wants to reinforce a positive habit that is completed a certain number of times within a specified period (say a week), I will open this app, sign in with my account and go to the Habit page by click on the "Habits" item of sidebar in main page. On the bottom right there is a "+" button linked to page creating a new habit. Once I clicked on it, I will see a new page with all the information about a new habit. By modifying those values I will create a custom habit that I want to reinforce. Finally, by clicking on the "ok" button on the bottom, I will be finish with creating a habit. Now, I will see my new habit at the end of the habit list.
 
 * As a user who has established a habit and no longer wants to use the app to reinforce it, I will open the app, sign in with my account, open the sidebar, click on "Habits", and press the trash can next to the habit which will delete it from the app.
 
