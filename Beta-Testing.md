@@ -4,9 +4,9 @@
 
 * As a user with a validate account, I will open this app, enter my email and password into "Email" and "Password" fields respectively, then tap the "SIGN IN" button bellow these two lines to log into the app.
 
-* As a user who has an account and wants to reinforce a positive habit that is completed a certain number of times within a specified period (say a week), I will open this app, sign in with my account ...........
+* As a user who has an account and wants to reinforce a positive habit that is completed a certain number of times within a specified period (say a week), I will open this app, sign in with my account, and press the check under the habit that has been completed.
 
-* As a user who has an account and wants to prevent their virtual rabbit from dying by recording a habit that they have completed, .........
+* As a user who has an account and wants to prevent their virtual rabbit from dying by recording a habit that they have completed, .......
 
 # Testing Procedure
 
