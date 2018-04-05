@@ -1,4 +1,4 @@
-# use cases
+# Use Cases
 
 * As a potential customer or new user, I will open this app and go to the sign up page by clicking the "Register Here" label on the sign in page, then create a new account with account name and password the same as what I provide in the "Email" and "Password" fields separately after I click the "SIGN UP" button.
 
