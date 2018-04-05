@@ -4,7 +4,7 @@
 
 * As a user with a validate account, I will open this app, enter my email and password into "Email" and "Password" fields respectively, then tap the "SIGN IN" button bellow these two lines to log into the app.
 
-* As a user who has an account and wants to reinforce a positive habit that is completed a certain number of times within a specified period (say a week), I will open this app, sign in with my account and go the the Habit page. On the button right there is a button where you can create a new habit. once you clicked on it, you can see a new page with all the information about a new habit, by modifying those value you can create a custom habit that you want to reinforce.
+* As a user who has an account and wants to reinforce a positive habit that is completed a certain number of times within a specified period (say a week), I will open this app, sign in with my account and go the the Habit page. On the button right there is a button where you can create a new habit. once i clicked on it, i can see a new page with all the information about a new habit, by modifying those value i can create a custom habit that i want to reinforce. Finally, by clicking on the "ok" button on the button i will be finish with creating a habit. Now, i can see the new habit in a habit list.
 
 * As a user who has established a habit and no longer wants to use the app to reinforce it, I will open the app, sign in with my account, open the sidebar, click on "Habits", and press the trash can next to the habit which will delete it from the app.
 
@@ -26,7 +26,7 @@
 ## Test 2
 
 * Target:
-  * This target is to test the process of adding a new positive habit that will be completed a certain number of times within a specified period.
+  * This target is to test the process of adding a new positive habit that will be completed a certain number of times within a specified period. (weekly for example)
 * Testing Procedure
   * After creating an account and logging in (see the testing instructions for Test 1), the user will tap the side bar in the home menu, then click on "Habits". In the Habits menu, click the pink plus button in the bottom right corner. Type in the custom habit info in the correct bars (for example, the title bar can be "trim the cat's nails", the description can be "so that your thighs don't get massacred when cuddling" and the repeat can be "1", with "week" selected from the drop down menu). Hit "okay" once everything is typed in.
 
