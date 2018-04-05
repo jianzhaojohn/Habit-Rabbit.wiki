@@ -1,4 +1,42 @@
-## Target 1
+# use cases
+
+* As a potential customer or new user, I will open this app and go to the sign up page by clicking the "Register Here" label on the sign in page, then create a new account with account name and password the same as what I provide in the "Email" and "Password" fields separately after I click the "SIGN UP" button.
+
+* As a user with an validate account, I will open this app, enter my email and password into "Email" and "Password" fields respectively, then tap the "SIGN IN" button bellow these two lines to log into the app.
+
+* As a user
+
+* As a user
+
+# Testing Procedure
+
+## Test 1
+* Target:
+  * The target is to test the feature of register a new unique account using the email and password provided by the user, with which he/she may login to the app latter.
+* Testing Procedure
+  1. Open the app by clicking on the Habit Rabbit icon. 
+  1. Go to the register page by tapping the "Register Here" label bellow the light grey "SIGN IN" button.
+  1. Type in your email (be sure this email contains "@") in the "Email" field with an envelope icon, then input in your password longer than 4 characters in the line with a lock icon and "Password" label right below email, and re-type your password in the third line named "Confirm Password" (make sure this password is exactly the same with the password you entered above). **NOTE:** Remember your email and password. You will use them to sign in latter.
+  1. Press on the light grey "SIGN UP" button to create your account.
+
+* Expected Outcome 
+  * The user will be brought to the login page again, if the new account is successfully created.
+  * The user will get some hints in related fields, if this register process is failed, explaining what goes wrong.
+
+## Test 2
+
+* Target:
+  * The target is to test the feature of register a new unique account using the email and password provided by the user, with which he/she may login to the app latter.
+* Testing Procedure
+  1. Open the app by clicking on the Habit Rabbit icon. 
+  1. Go to the register page by tapping the "Register Here" label bellow the light grey "SIGN IN" button.
+  1. Type in your email (be sure this email contains "@") in the "Email" field with an envelope icon, then input in your password longer than 4 characters in the line with a lock icon and "Password" label right below email, and re-type your password in the third line named "Confirm Password" (make sure this password is exactly the same with the password you entered above). **NOTE:** Remember your email and password. You will use them to sign in latter.
+  1. Press on the light grey "SIGN UP" button to create your account.
+
+* Expected Outcome 
+  * 
+
+### Target 1
 The target is for a user who wants to create an account that can log in and log out of this app.
 
 ### Testing
