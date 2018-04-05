@@ -6,7 +6,7 @@
 
 * As a user who has an account and wants to reinforce a positive habit that is completed a certain number of times within a specified period (say a week), I will open this app, sign in with my account, and press the check under the habit that has been completed.
 
-* As a user who has an account and wants to prevent their virtual rabbit from dying by recording a habit that they have completed, .......
+* As a user who has established a habit and no longer wants to use the app to reinforce it, I will open the app, sign in with my account, open the sidebar, click on "Habits", and press the trash can next to the habit which will delete it from the app.
 
 # Testing Procedure
 
